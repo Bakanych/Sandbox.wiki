@@ -1,6 +1,7 @@
 ## Goal
 Assume you are developing nuget package and wanna automate test and release new package versions. 
 The following steps are expected:
+
 For package project:
 * update version
 * build project
