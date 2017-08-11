@@ -20,7 +20,7 @@ Add the following code blocks for consumer test project build events:
 ### Pre-build event 
 ```
 set projname=MyProject
-set projdir=$(SolutionDir)!projname!\
+set projdir=$(SolutionDir)%projname%\
 set nugetdir=%projdir%nuget
 if $(Configuration)==Release (
 del %nugetdir% /F /S /Q
@@ -33,7 +33,7 @@ cd %projdir%
 ```
 setlocal enableDelayedExpansion
 set projname=MyProject
-set projdir=$(SolutionDir)!projname!\
+set projdir=$(SolutionDir)%projname%\
 set nugetdir=%projdir%nuget
 
 IF $(Configuration)==Release (
